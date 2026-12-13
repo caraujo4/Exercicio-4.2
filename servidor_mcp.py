@@ -2,7 +2,7 @@ import httpx
 from mcp.server.mcpserver import MCPServer
 
 API = "http://localhost:8000"
-mcp = MCPServer("tarefas-mcp")
+mcp = MCPServer("tarefas-mcp", log_level="WARNING")
 
 
 @mcp.tool()
